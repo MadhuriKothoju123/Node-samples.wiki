@@ -12,7 +12,7 @@
 * Suppose if you want to update the npm to latest version we can use "npm install -g npm"
 
 **installation of node js with chocolatey**
-* Firstly we have to run the power shell as admiration.
+* Firstly we have to run the powershell as Administrator.
 * then execute this command for " Set-ExecutionPolicy Bypass -Scope Process -Force". This temporarily allows PowerShell to run scripts for the installation.
 
 ![image](https://github.com/user-attachments/assets/30bd884e-269a-4942-ad6f-bbb025c94256)
@@ -33,5 +33,34 @@ choco -v
 choco install nodejs -y
 
 ```
+
+**NVM(Node version manager)**
+* can use Node Version Manager (nvm), a tool that allows you to install and switch between multiple versions of Node.js easily.
+* Download the nvm-setup.exe installer for Windows from the official GitHub page:
+[Download nvm for Windows](https://github.com/coreybutler/nvm-windows/releases)
+**Install a Specific Node.js Version**
+```
+ nvm install <version>
+nvm install 16
+nvm list //This command will show all Node.js versions installed via nvm.
+nvm use <version>
+nvm alias default <version>
+node -v
+```
+![image](https://github.com/user-attachments/assets/420986f1-9525-4812-9865-28144b702982)
+
+```
+Why Use nvm install <version>
+Using nvm install <version> is beneficial because it:
+
+Enables Multiple Versions: You can install and maintain multiple versions of Node.js on the same system, making it easy to switch between them.
+Simplifies Testing: Developers can test their applications across different Node.js versions to ensure compatibility.
+Manages Dependencies: Different projects may require different Node.js versions, so nvm allows you to match each project’s required Node.js version.
+Keeps Up to Date: You can easily update to new versions without affecting projects that rely on older versions.
+```
+
+
+
+
 
  
