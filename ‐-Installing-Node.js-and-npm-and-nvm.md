@@ -58,6 +58,8 @@ Simplifies Testing: Developers can test their applications across different Node
 Manages Dependencies: Different projects may require different Node.js versions, so nvm allows you to match each project’s required Node.js version.
 Keeps Up to Date: You can easily update to new versions without affecting projects that rely on older versions.
 ```
+# package management 
+![image](https://github.com/user-attachments/assets/6c5a3899-9d2d-4924-b33a-b55041fe43a7)
 
 
 
