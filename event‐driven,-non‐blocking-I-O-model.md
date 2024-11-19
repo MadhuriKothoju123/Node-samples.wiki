@@ -8,23 +8,20 @@ Node.js listens for events and executes corresponding callbacks when those event
 
 * Node.js performs I/O operations asynchronously.
 * While one operation is being processed, the CPU continues executing other tasks.
-# Event Loop:
 
-* The event loop is the mechanism that handles incoming events and their associated callbacks.
-* It ensures that asynchronous tasks are completed without blocking the main thread.
 
 ``` java script
 const http = require('http');
 const fs = require('fs');
 
 const PORT = 8080;
-
+const filePath = 'E:/DemoFiles/demofile4.txt'; 
 const server = http.createServer((req, res) => {
     console.log(`Received request for: ${req.url}`);
 
     if (req.url === '/file') {
         // Non-blocking file read
-        fs.readFile('example.txt', 'utf-8', (err, data) => {
+        fs.readFile(filePath, 'utf-8', (err, data) => {
             if (err) {
                 res.writeHead(500, { 'Content-Type': 'text/plain' });
                 res.end('Internal Server Error');
