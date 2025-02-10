@@ -90,3 +90,11 @@ console.log(emp2.getDetails()); // Alice is a Developer
 
 ```
 
+# To know the extensions in PostgreSQL
+```SQL
+CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
+SELECT * FROM pg_extension;
+
+```
+
+
