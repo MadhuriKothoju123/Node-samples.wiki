@@ -31,3 +31,13 @@ app.listen(PORT, () => {
 * It simplifies server-side development by providing:
 * A structured way to manage routes and middleware.
 * Additional functionality like templating, session management, and more.
+
+# Express.json
+
+* When a client sends a request with a JSON body (e.g., in a POST or PUT request), Express does not automatically parse the JSON data. 
+* This middleware enables automatic parsing, so the request body is available in req.body.
+
+``` java script
+app.use(express.json());// in-built
+app.use(bodyParser.json()); // are we can use external library body parser
+```
