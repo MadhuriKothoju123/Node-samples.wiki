@@ -41,3 +41,15 @@ app.listen(PORT, () => {
 app.use(express.json());// in-built
 app.use(bodyParser.json()); // are we can use external library body parser
 ```
+# Why Do We Need CORS?
+* If your frontend (React/Vue/Angular) runs on http://localhost:3000 and your backend (Node.js/Express) runs on http://localhost:5000, the browser blocks API calls due to Same-Origin Policy.
+
+``` java script
+Access to fetch at 'http://localhost:5000/api/employees' from origin 'http://localhost:3000' has been blocked by CORS policy.
+```
+* Enable CORS in your backend.
+* Frontend and Backend Are on Different Domains
+
+* Example:
+1 Frontend → https://example.com
+2 Backend → https://api.example.com
