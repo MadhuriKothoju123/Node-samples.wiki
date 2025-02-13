@@ -53,3 +53,12 @@ Access to fetch at 'http://localhost:5000/api/employees' from origin 'http://loc
 * Example:
 1 Frontend → https://example.com
 2 Backend → https://api.example.com
+``` java script
+app.use(
+  cors({
+    origin: "https://example.com", // Allow only this domain
+    methods: ["GET", "POST"], // Allow only specific methods
+    allowedHeaders: ["Content-Type", "Authorization"], // Allow specific headers
+  })
+);
+```
