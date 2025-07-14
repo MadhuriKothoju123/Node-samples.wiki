@@ -1,5 +1,5 @@
 Doker
-/** java script
+``` java script
 // Full Microservices Project with Auth, Employee, and Project Services
 // Supports NGINX (HTTPS), Docker Compose with Multiple Environment Files
 
@@ -212,4 +212,4 @@ ENV=development docker compose -f docker-compose.yml -f docker-compose.override.
 ENV=qa docker compose -f docker-compose.yml up --build
 
 ENV=production docker compose -f docker-compose.yml up --build
-**/
+``` 
